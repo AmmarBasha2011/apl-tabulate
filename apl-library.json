@@ -1,0 +1,21 @@
+{
+  "name": "tabulate",
+  "package": "tabulate",
+  "version": "1.0.0",
+  "title": "مكتبة tabulate — جداول نصية للغة APL",
+  "description": "جداول نصية مرتبة من القوائم والصفوف، بأنماط جاهزة.",
+  "entry": "tabulate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tabulate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tabulate",
+    "tabulate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tabulate"
+}
